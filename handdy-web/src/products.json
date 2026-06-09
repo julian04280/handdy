@@ -1,0 +1,68 @@
+[
+  {
+    "id": "artiko",
+    "name": "Artiko",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Artiko/Artiko_0001.png",
+      "/assets/products/escritorioExtensibleRepisas/Artiko/Artiko_0002.png",
+      "/assets/products/escritorioExtensibleRepisas/Artiko/Artiko_0003.png",
+      "/assets/products/escritorioExtensibleRepisas/Artiko/Artiko_0004.png"
+    ]
+  },
+  {
+    "id": "blanco",
+    "name": "Blanco",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Blanco/Blanco_0001.png",
+      "/assets/products/escritorioExtensibleRepisas/Blanco/Blanco_0002.png",
+      "/assets/products/escritorioExtensibleRepisas/Blanco/Blanco_0003.png",
+      "/assets/products/escritorioExtensibleRepisas/Blanco/Blanco_0004.png"
+    ]
+  },
+  {
+    "id": "caramel",
+    "name": "Caramel",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Caramel/Caramel_0001.png",
+      "/assets/products/escritorioExtensibleRepisas/Caramel/Caramel_0002.png",
+      "/assets/products/escritorioExtensibleRepisas/Caramel/Caramel_0003.png",
+      "/assets/products/escritorioExtensibleRepisas/Caramel/Caramel_0004.png"
+    ]
+  },
+  {
+    "id": "jerez",
+    "name": "Jerez",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Jerez/Jerez.png",
+      "/assets/products/escritorioExtensibleRepisas/Jerez/Jerez02.png",
+      "/assets/products/escritorioExtensibleRepisas/Jerez/Jerez03.png",
+      "/assets/products/escritorioExtensibleRepisas/Jerez/Jerez04.png"
+    ]
+  },
+  {
+    "id": "titanium",
+    "name": "Titanium",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Titanium/Titanium.png",
+      "/assets/products/escritorioExtensibleRepisas/Titanium/Titanium02.png",
+      "/assets/products/escritorioExtensibleRepisas/Titanium/Titanium03.png",
+      "/assets/products/escritorioExtensibleRepisas/Titanium/Titanium04.png"
+    ]
+  },
+  {
+    "id": "wengue",
+    "name": "Wengue",
+    "category": "Escritorio Extensible",
+    "images": [
+      "/assets/products/escritorioExtensibleRepisas/Wengue/wengue.png",
+      "/assets/products/escritorioExtensibleRepisas/Wengue/wengue02.png",
+      "/assets/products/escritorioExtensibleRepisas/Wengue/wengue03.png",
+      "/assets/products/escritorioExtensibleRepisas/Wengue/wengue04.png"
+    ]
+  }
+]
